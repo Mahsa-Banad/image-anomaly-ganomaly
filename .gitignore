@@ -1,0 +1,17 @@
+cat > .gitignore << 'EOF'
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+data/good/*
+data/anomaly/*
+!data/good/.gitkeep
+!data/anomaly/.gitkeep
+checkpoints/
+*.pth
+*.log
+.DS_Store
+.mvtec_kaggle/
+EOF
